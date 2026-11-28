@@ -9,6 +9,7 @@
   <a href="https://www.gnu.org/software/bash/"><img src="https://img.shields.io/badge/shell-POSIX%2FBash%203.2%2B-blue.svg" alt="Shell" /></a>
   <a href="https://microsoft.com/powershell"><img src="https://img.shields.io/badge/powershell-5.1%20%7C%207%2B-blue.svg" alt="PowerShell" /></a>
   <a href="#supported-platforms"><img src="https://img.shields.io/badge/platform-Linux%20%7C%20macOS%20%7C%20Windows-lightgrey.svg" alt="Platform" /></a>
+  <a href="https://www.youtube.com/watch?v=Fv6xu2NfKRg"><img src="https://img.shields.io/badge/YouTube-1--Min%20Tutorial-red.svg?logo=youtube" alt="YouTube Tutorial" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a>
 </p>
 
@@ -17,6 +18,20 @@ Flutter-Kick is an open-source Flutter and Android SDK installer that automatica
 Install Flutter SDK, Android SDK command-line tools, Java JDK, Gradle, Android NDK, and CMake on Windows, macOS, or Linux using a single installation command.
 
 Built for Flutter developers, CI/CD pipelines, and lightweight Android development environments, Flutter-Kick simplifies installation, environment configuration, verification, and uninstallation.
+
+---
+
+## 📺 1-Minute Video Walkthrough
+
+Watch the complete feature tour in 60 seconds — smart tool detection, interactive setup, and toolchain diagnostics:
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Fv6xu2NfKRg" target="_blank" title="Watch 1-Minute Flutter-Kick Tutorial on YouTube">
+    <img src="https://img.youtube.com/vi/Fv6xu2NfKRg/maxresdefault.jpg" alt="Flutter-Kick 1-Minute Feature Walkthrough" width="85%" />
+  </a>
+  <br />
+  <a href="https://www.youtube.com/watch?v=Fv6xu2NfKRg"><strong>▶ Watch the 1-Minute Feature Walkthrough on YouTube</strong></a>
+</p>
 
 ---
 
